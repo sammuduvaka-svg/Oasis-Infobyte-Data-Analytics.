@@ -1,0 +1,10 @@
+Customer_ID,Name,Age,Gender,City,Purchase_Amount
+101,Anu,22.0,Female,Hyderabad,500.0
+102,Ravi,25.0,Male,Delhi,1200.0
+103,Sam,25.0,Female,Mumbai,800.0
+104,Priya,28.0,Male,Hyderabad,1000.0
+105,Kiran,24.0,Female,Delhi,1500.0
+106,Meena,25.0,Male,Delhi,900.0
+107,Arun,23.0,Female,Mumbai,700.0
+108,Riya,26.0,Female,Chennai,1100.0
+109,John,30.0,Male,Delhi,2000.0
