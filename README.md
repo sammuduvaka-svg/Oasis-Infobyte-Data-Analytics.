@@ -1,11 +1,10 @@
-Task 3 – Data Cleaning
+Oasis Infobyte – Data Analytics Internship
 
-Internship: Oasis Infobyte – Data Analytics
-Project: Cleaning Data
+Task 3: Data Cleaning
 
 Objective
 
-To demonstrate professional-level data cleaning skills by taking a messy dataset and systematically transforming it into a clean, analysis-ready dataset.
+To demonstrate data cleaning skills by transforming a messy customer dataset into a clean, analysis-ready dataset.
 
 Tools and Technologies
 
@@ -14,34 +13,56 @@ Tools and Technologies
 - NumPy
 - Google Colab
 
-Work Performed
+Dataset Information
 
-1. Created and inspected a sample customer dataset.
+This project uses a synthetic customer dataset created for learning and demonstrating data cleaning techniques.
+
+The dataset contains 10 initial records and 6 columns:
+
+- Customer ID
+- Name
+- Age
+- Gender
+- City
+- Purchase Amount
+
+Data Cleaning Process
+
+1. Loaded and inspected the dataset.
 2. Identified missing values.
 3. Removed duplicate records.
 4. Standardized inconsistent gender values.
-5. Handled missing numerical and categorical values.
-6. Identified an invalid age value.
-7. Performed IQR-based outlier detection.
-8. Exported the cleaned dataset as CSV.
+5. Handled missing numerical values using median.
+6. Handled missing categorical values using mode.
+7. Identified an invalid age value and handled it.
+8. Applied IQR-based outlier detection.
+9. Exported the cleaned dataset as a CSV file.
 
-Dataset
+Before and After Data Quality Report
 
-A synthetic customer dataset created for this learning project.
+Metric| Before| After
+Rows| 10| 9
+Columns| 6| 6
+Missing values| 3| 0
+Duplicate rows| 1| 0
 
 Final Results
 
-- Original records: 10
-- Cleaned records: 9
-- Columns: 6
-- Remaining missing values: 0
-- Remaining duplicate rows: 0
+- 9 clean customer records.
+- No missing values remaining.
+- No duplicate records remaining.
+- Consistent gender values.
+- Cleaned dataset exported successfully.
 
-Files
+Project Files
 
-- "Task_3_Data_Cleaning.ipynb" – Python notebook
-- "cleaned_customer_data.csv" – Cleaned dataset
+- "Task_3_Data_Cleaning.ipynb" – Python notebook.
+- "cleaned_customer_data.csv" – Cleaned dataset.
+- "README.md" – Project documentation.
 
 Conclusion
 
-The project demonstrates basic data cleaning, data quality inspection, standardization, missing value handling and outlier detection using Python.
+This project provided practical experience in data inspection, missing value treatment, duplicate removal, data standardization and outlier detection using Python.
+
+Internship Organization: Oasis Infobyte
+Track: Data Analytics
