@@ -66,3 +66,11 @@ This project provided practical experience in data inspection, missing value tre
 
 Internship Organization: Oasis Infobyte
 Track: Data Analytics
+
+Project Repository
+
+GitHub: https://github.com/sammuduvaka-svg/Oasis-Infobyte-Data-Analytics
+
+Internship
+
+Oasis Infobyte – Data Analytics Internship
