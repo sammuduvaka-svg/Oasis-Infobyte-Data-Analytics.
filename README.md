@@ -1,76 +1,84 @@
-Oasis Infobyte – Data Analytics Internship
+📊 Oasis Infobyte – Data Analytics Internship
 
-Task 3: Data Cleaning
+Welcome to my Data Analytics Internship project repository at Oasis Infobyte.
 
-Objective
+This repository contains three projects completed as part of my learning journey in Data Analytics.
 
-To demonstrate data cleaning skills by transforming a messy customer dataset into a clean, analysis-ready dataset.
+👩‍💻 About Me
 
-Tools and Technologies
+I am a B.Tech student specialising in Artificial Intelligence and Machine Learning. I am passionate about learning Python, Data Analytics, and exploring real-world datasets.
+
+🛠️ Tools & Technologies
 
 - Python
 - Pandas
 - NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
 - Google Colab
+- GitHub
 
-Dataset Information
+📁 Projects
 
-This project uses a synthetic customer dataset created for learning and demonstrating data cleaning techniques.
+Task 1: Retail Sales Exploratory Data Analysis (EDA)
 
-The dataset contains 10 initial records and 6 columns:
+Objective: Explore retail transaction data to understand sales patterns and product performance.
 
-- Customer ID
-- Name
-- Age
-- Gender
-- City
-- Purchase Amount
+Work performed:
 
-Data Cleaning Process
+- Explored and inspected the dataset.
+- Analysed monthly sales trends.
+- Identified top-selling products.
+- Analysed revenue by product.
+- Created a correlation heatmap.
+- Prepared business recommendations.
 
-1. Loaded and inspected the dataset.
-2. Identified missing values.
-3. Removed duplicate records.
-4. Standardized inconsistent gender values.
-5. Handled missing numerical values using median.
-6. Handled missing categorical values using mode.
-7. Identified an invalid age value and handled it.
-8. Applied IQR-based outlier detection.
-9. Exported the cleaned dataset as a CSV file.
+Dataset: "UCI Online Retail Dataset" (https://archive.ics.uci.edu/dataset/352/online+retail)
 
-Before and After Data Quality Report
+Task 2: Customer Segmentation Analysis
 
-Metric| Before| After
-Rows| 10| 9
-Columns| 6| 6
-Missing values| 3| 0
-Duplicate rows| 1| 0
+Objective: Group customers based on annual income and spending scores.
 
-Final Results
+Work performed:
 
-- 9 clean customer records.
-- No missing values remaining.
-- No duplicate records remaining.
-- Consistent gender values.
-- Cleaned dataset exported successfully.
+- Explored customer data.
+- Applied the Elbow Method.
+- Implemented K-Means clustering.
+- Visualised customer segments.
+- Analysed customer groups.
+- Prepared business recommendations.
 
-Project Files
+Dataset: "Mall Customers Dataset" (https://raw.githubusercontent.com/NelakurthiSudheer/Mall-Customers-Segmentation/main/Dataset/Mall_Customers.csv)
 
-- "Task_3_Data_Cleaning.ipynb" – Python notebook.
-- "cleaned_customer_data.csv" – Cleaned dataset.
-- "README.md" – Project documentation.
+Task 3: Data Cleaning
 
-Conclusion
+Objective: Practise data cleaning and preprocessing techniques.
 
-This project provided practical experience in data inspection, missing value treatment, duplicate removal, data standardization and outlier detection using Python.
+Work performed:
 
-Internship Organization: Oasis Infobyte
-Track: Data Analytics
+- Created a synthetic customer dataset.
+- Identified missing values.
+- Removed duplicate records.
+- Standardised inconsistent data.
+- Handled invalid values.
+- Detected outliers using the IQR method.
 
-Project Repository
+Note: This project uses a synthetic practice dataset.
 
-GitHub: https://github.com/sammuduvaka-svg/Oasis-Infobyte-Data-Analytics
+🎯 Learning Outcomes
 
-Internship
+- Improved Python and Pandas skills.
+- Learned data cleaning techniques.
+- Practised exploratory data analysis.
+- Understood K-Means clustering.
+- Improved data visualisation skills.
+- Gained practical experience using Google Colab and GitHub.
 
-Oasis Infobyte – Data Analytics Internship
+🙏 Acknowledgement
+
+Thank you to Oasis Infobyte for providing this learning opportunity and helping me develop my technical skills.
+
+---
+
+Thank you for visiting my repository! 🌱
